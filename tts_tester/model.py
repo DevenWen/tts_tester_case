@@ -46,7 +46,5 @@ OUTPUT_COLUMNS: dict[str, str] = {
 }
 
 ALL_COLUMNS: dict[str, str] = {}
-for cn, en in INPUT_COLUMNS.items():
-    ALL_COLUMNS[en] = cn
-for cn, en in OUTPUT_COLUMNS.items():
-    ALL_COLUMNS[en] = cn
+ALL_COLUMNS.update(INPUT_COLUMNS)
+ALL_COLUMNS.update(OUTPUT_COLUMNS)

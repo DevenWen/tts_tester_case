@@ -34,9 +34,9 @@ class TTSConfig:
 
 @dataclass
 class LLMConfig:
+    model: str
+    api_key: str
     api_base: str = ""
-    model: str = ""
-    api_key: str = ""
 
 
 @dataclass

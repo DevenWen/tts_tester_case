@@ -34,10 +34,10 @@ class TestTestCase:
         assert OUTPUT_COLUMNS["归一输出文本"] == "normalized_text"
 
     def test_all_columns_has_all(self):
-        for v in INPUT_COLUMNS.values():
-            assert v in ALL_COLUMNS
-        for v in OUTPUT_COLUMNS.values():
-            assert v in ALL_COLUMNS
+        """All column mapping values should be valid TestCase field names."""
+        all_field_names = set(TestCase.field_names())
+        for v in ALL_COLUMNS.values():
+            assert v in all_field_names, f"{v} is not a TestCase field"
 
     def test_total_column_count(self):
         assert len(ALL_COLUMNS) == 13
