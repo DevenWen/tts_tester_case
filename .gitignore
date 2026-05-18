@@ -2,4 +2,12 @@
 __pycache__/
 *.pyc
 *.pyo
+*.egg-info/
 .pytest_cache/
+
+# Output directories — keep the directory, ignore generated subdirs
+output/*/
+!output/.gitkeep
+
+# Environment
+.env
